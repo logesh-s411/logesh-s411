@@ -55,8 +55,8 @@ _Add your hackathons, paper presentations, prizes and certifications here._
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/logesh-s411
-- LinkedIn: Add your LinkedIn profile URL
-- Email: Add your professional email
+- LinkedIn: www.linkedin.com/in/logesh-s0430
+- Email: kit28.24bcs081@gmail.com
 
 ---
 
